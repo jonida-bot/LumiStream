@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumiStream — Discover Movies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sidebar-backdrop"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">L</div>
+      <span class="logo-text">LumiStream</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Menu</div>
+      <a href="index.html" class="nav-item active"><span class="nav-icon"><i class="fa-solid fa-house"></i></span><span>Home</span></a>
+      <a href="catalog.html" class="nav-item"><span class="nav-icon"><i class="fa-solid fa-film"></i></span><span>Catalog</span></a>
+      <a href="reviews.html" class="nav-item"><span class="nav-icon"><i class="fa-solid fa-comments"></i></span><span>Reviews</span></a>
+      <div class="nav-section-label">Personal</div>
+      <a href="profile.html?tab=favorites" class="nav-item" data-nav="favorites"><span class="nav-icon"><i class="fa-solid fa-heart"></i></span><span>Favorites</span></a>
+      <a href="profile.html?tab=watchlist" class="nav-item" data-nav="watchlist"><span class="nav-icon"><i class="fa-solid fa-bookmark"></i></span><span>Watchlist</span></a>
+      <a href="profile.html?tab=reviews" class="nav-item" data-nav="profile"><span class="nav-icon"><i class="fa-solid fa-user"></i></span><span>Profile</span></a>
+    </nav>
+    <button class="nav-item logout-btn" id="logout-btn" type="button"><span class="nav-icon"><i class="fa-solid fa-right-from-bracket"></i></span><span>Logout</span></button>
+    <div class="dark-mode-toggle">
+      <span class="nav-icon"><i class="fa-solid fa-moon"></i></span>
+      <span>Dark Mode</span>
+      <div class="toggle-switch"></div>
+    </div>
+  </aside>
+
+  <main class="main-content" data-page="home">
+    <div class="top-bar">
+      <button class="sidebar-toggle"><i class="fa-solid fa-bars"></i></button>
+      <div class="search-container">
+        <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" id="search-input" class="search-input" placeholder="Search movies, genres, directors...">
+      </div>
+      <div class="user-controls">
+        <button class="icon-btn" id="notifications-btn" type="button">
+          <i class="fa-solid fa-bell"></i>
+          <span class="badge hidden" id="notif-badge">0</span>
+        </button>
+        <div class="user-avatar">CV</div>
+
+        <div class="notifications-panel" id="notifications-panel">
+          <div class="notifications-header">
+            <span class="notifications-title">Notifications</span>
+            <span class="mark-read-btn" id="mark-all-read">Mark all as read</span>
+          </div>
+          <div class="notifications-list" id="notifications-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-banner" id="hero-banner">
+      <div class="hero-overlay">
+        <div class="hero-badge"><i class="fa-solid fa-fire"></i> Trending #1</div>
+        <h1 class="hero-title">Loading...</h1>
+        <div class="hero-meta"><span>—</span></div>
+        <p class="hero-description">Loading movie information...</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick=""><i class="fa-solid fa-play"></i>View Details</button>
+          <button class="btn-outline"><i class="fa-solid fa-plus"></i>Watchlist</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card"><div class="stat-icon blue"><i class="fa-solid fa-film"></i></div><div class="stat-info"><div class="stat-value" id="stat-total">—</div><div class="stat-label">Total Movies</div></div></div>
+      <div class="stat-card"><div class="stat-icon amber"><i class="fa-solid fa-star"></i></div><div class="stat-info"><div class="stat-value" id="stat-rating">—</div><div class="stat-label">Avg Rating</div></div></div>
+      <div class="stat-card"><div class="stat-icon green"><i class="fa-solid fa-masks-theater"></i></div><div class="stat-info"><div class="stat-value" id="stat-genres">—</div><div class="stat-label">Genres</div></div></div>
+      <div class="stat-card"><div class="stat-icon rose"><i class="fa-solid fa-comment-dots"></i></div><div class="stat-info"><div class="stat-value" id="stat-reviews">—</div><div class="stat-label">Total Reviews</div></div></div>
+    </div>
+
+    <div id="home-search-results" style="display:none;">
+      <div class="section-header" style="margin-bottom:16px;">
+        <h2 class="section-title"><i class="fa-solid fa-magnifying-glass"></i>Search Results</h2>
+        <span class="home-search-count result-count"></span>
+      </div>
+      <div class="movie-grid"></div>
+    </div>
+
+    <div class="home-sections">
+      <section>
+        <div class="section-header">
+          <h2 class="section-title"><i class="fa-solid fa-fire"></i>Trending Now</h2>
+          <a href="catalog.html" class="see-all-link">See All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="loading-spinner"><div class="spinner"></div><span>Loading...</span></div>
+        <div class="movie-scroll" id="trending-movies"></div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2 class="section-title"><i class="fa-solid fa-crown"></i>Top Rated</h2>
+          <a href="catalog.html" class="see-all-link">See All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="movie-scroll" id="top-rated-movies"></div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2 class="section-title"><i class="fa-solid fa-clock"></i>Recently Added</h2>
+          <a href="catalog.html" class="see-all-link">See All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="movie-scroll" id="recent-movies"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="data/data.js"></script>
+  <script src="js/movieService.js"></script>
+  <script src="js/uiRenderer.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

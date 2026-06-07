@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumiStream — Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sidebar-backdrop"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">L</div>
+      <span class="logo-text">LumiStream</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Menu</div>
+      <a href="index.html" class="nav-item"><span class="nav-icon"><i class="fa-solid fa-house"></i></span><span>Home</span></a>
+      <a href="catalog.html" class="nav-item"><span class="nav-icon"><i class="fa-solid fa-film"></i></span><span>Catalog</span></a>
+      <a href="reviews.html" class="nav-item"><span class="nav-icon"><i class="fa-solid fa-comments"></i></span><span>Reviews</span></a>
+      <div class="nav-section-label">Personal</div>
+      <a href="profile.html?tab=favorites" class="nav-item" data-nav="favorites"><span class="nav-icon"><i class="fa-solid fa-heart"></i></span><span>Favorites</span></a>
+      <a href="profile.html?tab=watchlist" class="nav-item" data-nav="watchlist"><span class="nav-icon"><i class="fa-solid fa-bookmark"></i></span><span>Watchlist</span></a>
+      <a href="profile.html?tab=reviews" class="nav-item active" data-nav="profile"><span class="nav-icon"><i class="fa-solid fa-user"></i></span><span>Profile</span></a>
+    </nav>
+    <button class="nav-item logout-btn" id="logout-btn" type="button"><span class="nav-icon"><i class="fa-solid fa-right-from-bracket"></i></span><span>Logout</span></button>
+    <div class="dark-mode-toggle">
+      <span class="nav-icon"><i class="fa-solid fa-moon"></i></span>
+      <span>Dark Mode</span>
+      <div class="toggle-switch"></div>
+    </div>
+  </aside>
+
+  <main class="main-content" data-page="profile">
+    <div class="top-bar">
+      <button class="sidebar-toggle"><i class="fa-solid fa-bars"></i></button>
+      <div class="search-container">
+        <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" id="search-input" class="search-input" placeholder="Search movies, genres, directors...">
+      </div>
+      <div class="user-controls">
+        <button class="icon-btn" id="notifications-btn" type="button">
+          <i class="fa-solid fa-bell"></i>
+          <span class="badge hidden" id="notif-badge">0</span>
+        </button>
+        <div class="user-avatar">CV</div>
+        <div class="notifications-panel" id="notifications-panel">
+          <div class="notifications-header">
+            <span class="notifications-title">Notifications</span>
+            <span class="mark-read-btn" id="mark-all-read">Mark all as read</span>
+          </div>
+          <div class="notifications-list" id="notifications-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="loading-spinner"><div class="spinner"></div><span>Loading profile...</span></div>
+
+    <div class="profile-layout">
+      <div class="profile-card">
+        <div class="profile-avatar-big" id="profile-avatar">CV</div>
+        <div class="profile-name" id="profile-name"></div>
+        <div class="profile-email" id="profile-email"></div>
+        <div class="profile-bio" id="profile-bio"></div>
+        <div class="profile-joined" id="profile-joined"></div>
+
+        <div class="profile-stats-grid">
+          <div class="profile-stat-item">
+            <div class="profile-stat-value" id="pstat-reviews">0</div>
+            <div class="profile-stat-label">Reviews</div>
+          </div>
+          <div class="profile-stat-item">
+            <div class="profile-stat-value" id="pstat-avg">0</div>
+            <div class="profile-stat-label">Avg Rating</div>
+          </div>
+          <div class="profile-stat-item">
+            <div class="profile-stat-value" id="pstat-favs">0</div>
+            <div class="profile-stat-label">Favorites</div>
+          </div>
+          <div class="profile-stat-item">
+            <div class="profile-stat-value" id="pstat-watchlist">0</div>
+            <div class="profile-stat-label">Watchlist</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-content">
+        <div class="tab-bar">
+          <button class="tab-btn active" data-tab="favorites"><i class="fa-solid fa-heart"></i>Favorites</button>
+          <button class="tab-btn" data-tab="watchlist"><i class="fa-solid fa-bookmark"></i>Watchlist</button>
+          <button class="tab-btn" data-tab="reviews"><i class="fa-solid fa-pen"></i>Reviews</button>
+        </div>
+
+        <div class="tab-content active" id="tab-favorites">
+          <div class="movie-grid" id="favorites-grid"></div>
+        </div>
+
+        <div class="tab-content" id="tab-watchlist">
+          <div class="movie-grid" id="watchlist-grid"></div>
+        </div>
+
+        <div class="tab-content" id="tab-reviews">
+          <div id="my-reviews-list"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="data/data.js"></script>
+  <script src="js/movieService.js"></script>
+  <script src="js/uiRenderer.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

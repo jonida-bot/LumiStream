@@ -1,0 +1,742 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "genre": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "rating": 4.8,
+      "director": "Christopher Nolan",
+      "duration": "2h 28min",
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO.",
+      "poster": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page",
+        "Tom Hardy"
+      ],
+      "reviewCount": 324,
+      "favoriteCount": 1580,
+      "dateAdded": "2026-04-10",
+      "trending": true,
+      "topRated": true
+    },
+    {
+      "id": 2,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "rating": 4.9,
+      "director": "Christopher Nolan",
+      "duration": "2h 32min",
+      "description": "When the menace known as the Joker wreaks havoc on Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "poster": "images/The Dark Knight  Movie Poster.jpg",
+      "backdrop": "images/DarkKnightbackdrop.jpg",
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart",
+        "Gary Oldman"
+      ],
+      "reviewCount": 512,
+      "favoriteCount": 2100,
+      "dateAdded": "2026-03-15",
+      "trending": true,
+      "topRated": true
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": [
+        "Sci-Fi",
+        "Drama",
+        "Adventure"
+      ],
+      "rating": 4.7,
+      "director": "Christopher Nolan",
+      "duration": "2h 49min",
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival as Earth becomes uninhabitable.",
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "backdrop": "images/Interstellarbackdrop.jpg",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain",
+        "Michael Caine"
+      ],
+      "reviewCount": 289,
+      "favoriteCount": 1420,
+      "dateAdded": "2026-04-01",
+      "trending": true,
+      "topRated": true
+    },
+    {
+      "id": 4,
+      "title": "Parasite",
+      "year": 2019,
+      "genre": [
+        "Thriller",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 4.6,
+      "director": "Bong Joon-ho",
+      "duration": "2h 12min",
+      "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+      "cast": [
+        "Song Kang-ho",
+        "Lee Sun-kyun",
+        "Cho Yeo-jeong",
+        "Choi Woo-shik"
+      ],
+      "reviewCount": 198,
+      "favoriteCount": 980,
+      "dateAdded": "2026-04-12",
+      "trending": true,
+      "topRated": true
+    },
+    {
+      "id": 5,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "genre": [
+        "Drama"
+      ],
+      "rating": 4.9,
+      "director": "Frank Darabont",
+      "duration": "2h 22min",
+      "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "poster": "images/The Shawshank Redemptionposter.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+      "cast": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Bob Gunton",
+        "William Sadler"
+      ],
+      "reviewCount": 678,
+      "favoriteCount": 3200,
+      "dateAdded": "2026-02-20",
+      "trending": false,
+      "topRated": true
+    },
+    {
+      "id": 6,
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "rating": 4.5,
+      "director": "Quentin Tarantino",
+      "duration": "2h 34min",
+      "description": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
+      "poster": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "cast": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson",
+        "Bruce Willis"
+      ],
+      "reviewCount": 445,
+      "favoriteCount": 1850,
+      "dateAdded": "2026-03-01",
+      "trending": false,
+      "topRated": true
+    },
+    {
+      "id": 7,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "genre": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "rating": 4.4,
+      "director": "Denis Villeneuve",
+      "duration": "2h 46min",
+      "description": "Paul Atreides unites with the Fremen to seek revenge against those who destroyed his family, facing a choice between love and the fate of the universe.",
+      "poster": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Austin Butler",
+        "Florence Pugh"
+      ],
+      "reviewCount": 256,
+      "favoriteCount": 1340,
+      "dateAdded": "2026-04-14",
+      "trending": true,
+      "topRated": false
+    },
+    {
+      "id": 8,
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023,
+      "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 4.5,
+      "director": "Joaquim Dos Santos",
+      "duration": "2h 20min",
+      "description": "Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence.",
+      "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg",
+      "cast": [
+        "Shameik Moore",
+        "Hailee Steinfeld",
+        "Oscar Isaac",
+        "Jake Johnson"
+      ],
+      "reviewCount": 312,
+      "favoriteCount": 1650,
+      "dateAdded": "2026-04-08",
+      "trending": true,
+      "topRated": false
+    },
+    {
+      "id": 9,
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "rating": 4.3,
+      "director": "Daniel Kwan",
+      "duration": "2h 19min",
+      "description": "An aging Chinese immigrant is swept up in an insane adventure where she alone can save the world by exploring other universes.",
+      "poster": "https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg",
+      "backdrop": "images/Everything Everywhere All At Oncebackdrop.jpg",
+      "cast": [
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Ke Huy Quan",
+        "Jamie Lee Curtis"
+      ],
+      "reviewCount": 278,
+      "favoriteCount": 1100,
+      "dateAdded": "2026-03-28",
+      "trending": true,
+      "topRated": false
+    },
+    {
+      "id": 10,
+      "title": "The Godfather",
+      "year": 1972,
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "rating": 4.9,
+      "director": "Francis Ford Coppola",
+      "duration": "2h 55min",
+      "description": "The aging patriarch of an organized crime dynasty transfers control to his reluctant son, unfolding a saga of power and family loyalty.",
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/tmU7GeKVybMWFButWEGl2M4GeiP.jpg",
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan",
+        "Robert Duvall"
+      ],
+      "reviewCount": 890,
+      "favoriteCount": 4500,
+      "dateAdded": "2026-01-15",
+      "trending": false,
+      "topRated": true
+    },
+    {
+      "id": 11,
+      "title": "Oppenheimer",
+      "year": 2023,
+      "genre": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 4.5,
+      "director": "Christopher Nolan",
+      "duration": "3h 0min",
+      "description": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/nb3xI8XI3w4pMVZ38VijbsyBqP4.jpg",
+      "cast": [
+        "Cillian Murphy",
+        "Emily Blunt",
+        "Robert Downey Jr.",
+        "Matt Damon"
+      ],
+      "reviewCount": 345,
+      "favoriteCount": 1780,
+      "dateAdded": "2026-04-05",
+      "trending": true,
+      "topRated": true
+    },
+    {
+      "id": 12,
+      "title": "Whiplash",
+      "year": 2014,
+      "genre": [
+        "Drama",
+        "Music"
+      ],
+      "rating": 4.6,
+      "director": "Damien Chazelle",
+      "duration": "1h 46min",
+      "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing.",
+      "poster": "images/WHIPLASHposter.jpg",
+      "backdrop": "images/whiplashbackdrop.jpg",
+      "cast": [
+        "Miles Teller",
+        "J.K. Simmons",
+        "Melissa Benoist",
+        "Paul Reiser"
+      ],
+      "reviewCount": 234,
+      "favoriteCount": 1200,
+      "dateAdded": "2026-03-20",
+      "trending": false,
+      "topRated": true
+    },
+    {
+      "id": 13,
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "genre": [
+        "Comedy",
+        "Adventure",
+        "Drama"
+      ],
+      "rating": 4.2,
+      "director": "Wes Anderson",
+      "duration": "1h 39min",
+      "description": "A writer encounters the owner of an aging high-class hotel, who tells him of his early years serving as a lobby boy in the hotel's glorious years.",
+      "poster": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+      "backdrop": "images/The Grand Budapest Hotel backdrop.jpg",
+      "cast": [
+        "Ralph Fiennes",
+        "F. Murray Abraham",
+        "Tony Revolori",
+        "Saoirse Ronan"
+      ],
+      "reviewCount": 189,
+      "favoriteCount": 890,
+      "dateAdded": "2026-03-10",
+      "trending": false,
+      "topRated": false
+    },
+    {
+      "id": 14,
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "rating": 4.4,
+      "director": "George Miller",
+      "duration": "2h 0min",
+      "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search of her homeland with the aid of a group of female prisoners and a drifter.",
+      "poster": "https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg",
+      "backdrop": "images/MadMaxbackdrop.jpg",
+      "cast": [
+        "Tom Hardy",
+        "Charlize Theron",
+        "Nicholas Hoult",
+        "Hugh Keays-Byrne"
+      ],
+      "reviewCount": 356,
+      "favoriteCount": 1560,
+      "dateAdded": "2026-04-13",
+      "trending": true,
+      "topRated": false
+    },
+    {
+      "id": 15,
+      "title": "La La Land",
+      "year": 2016,
+      "genre": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "rating": 4.3,
+      "director": "Damien Chazelle",
+      "duration": "2h 8min",
+      "description": "While navigating their careers in Los Angeles, a pianist and an actress fall in love while attempting to reconcile their aspirations for the future.",
+      "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "backdrop": "images/LaLaLandbackdrop.jpg",
+      "cast": [
+        "Ryan Gosling",
+        "Emma Stone",
+        "John Legend",
+        "Rosemarie DeWitt"
+      ],
+      "reviewCount": 267,
+      "favoriteCount": 1380,
+      "dateAdded": "2026-02-28",
+      "trending": false,
+      "topRated": false
+    },
+    {
+      "id": 16,
+      "title": "Get Out",
+      "year": 2017,
+      "genre": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "rating": 4.3,
+      "director": "Jordan Peele",
+      "duration": "1h 44min",
+      "description": "A young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him reaches a boiling point.",
+      "poster": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "backdrop": "images/GetOutbackdrop.jpg",
+      "cast": [
+        "Daniel Kaluuya",
+        "Allison Williams",
+        "Bradley Whitford",
+        "Catherine Keener"
+      ],
+      "reviewCount": 223,
+      "favoriteCount": 1050,
+      "dateAdded": "2026-03-05",
+      "trending": false,
+      "topRated": false
+    },
+    {
+      "id": 17,
+      "title": "The Batman",
+      "year": 2022,
+      "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "rating": 4.2,
+      "director": "Matt Reeves",
+      "duration": "2h 56min",
+      "description": "When a sadistic serial killer begins murdering key political figures in Gotham, Batman is forced to investigate the city's hidden corruption.",
+      "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "backdrop": "images/TheBatmanbackdrop.jpg",
+      "cast": [
+        "Robert Pattinson",
+        "Zoë Kravitz",
+        "Paul Dano",
+        "Colin Farrell"
+      ],
+      "reviewCount": 298,
+      "favoriteCount": 1420,
+      "dateAdded": "2026-04-11",
+      "trending": true,
+      "topRated": false
+    },
+    {
+      "id": 18,
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "genre": [
+        "Sci-Fi",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 3.6,
+      "director": "Denis Villeneuve",
+      "duration": "2h 44min",
+      "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+      "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/ilRyazdMJwN05exqhwK4tMKBYZs.jpg",
+      "cast": [
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas",
+        "Jared Leto"
+      ],
+      "reviewCount": 187,
+      "favoriteCount": 920,
+      "dateAdded": "2026-02-15",
+      "trending": false,
+      "topRated": false
+    },
+    {
+      "id": 19,
+      "title": "Joker",
+      "year": 2019,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 4.2,
+      "director": "Todd Phillips",
+      "duration": "2h 2min",
+      "description": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral that leads to the creation of an iconic villain.",
+      "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/n6bUvigpRFqSwmPp1m2YADdbRBc.jpg",
+      "cast": [
+        "Joaquin Phoenix",
+        "Robert De Niro",
+        "Zazie Beetz",
+        "Frances Conroy"
+      ],
+      "reviewCount": 412,
+      "favoriteCount": 1890,
+      "dateAdded": "2026-03-22",
+      "trending": false,
+      "topRated": false
+    },
+    {
+      "id": 20,
+      "title": "The Social Network",
+      "year": 2010,
+      "genre": [
+        "Drama"
+      ],
+      "rating": 3.6,
+      "director": "David Fincher",
+      "duration": "2h 0min",
+      "description": "As Harvard students create the social networking site that would become known as Facebook, they deal with lawsuits and betrayals.",
+      "poster": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "backdrop": "images/TheSocialnetworkbackdrop.jpg",
+      "cast": [
+        "Jesse Eisenberg",
+        "Andrew Garfield",
+        "Justin Timberlake",
+        "Armie Hammer"
+      ],
+      "reviewCount": 156,
+      "favoriteCount": 780,
+      "dateAdded": "2026-04-02",
+      "trending": false,
+      "topRated": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "movieId": 1,
+      "userId": "user1",
+      "username": "CinemaLover",
+      "avatar": "CL",
+      "rating": 5,
+      "title": "A masterpiece of modern cinema",
+      "text": "Nolan delivers an intricate, multi-layered thriller that keeps you guessing. The visual effects are stunning, and the concept of dream-within-a-dream is executed brilliantly. DiCaprio gives one of his best performances.",
+      "date": "2026-04-08",
+      "helpful": 45,
+      "comments": [
+        {
+          "id": 1,
+          "userId": "user2",
+          "username": "FilmBuff99",
+          "text": "Completely agree! The hallway fight scene alone is worth watching.",
+          "date": "2026-04-09"
+        },
+        {
+          "id": 2,
+          "userId": "user3",
+          "username": "MovieNerd",
+          "text": "The ending still makes me think every time I watch it.",
+          "date": "2026-04-09"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "movieId": 1,
+      "userId": "user4",
+      "username": "SciFiFan",
+      "avatar": "SF",
+      "rating": 5,
+      "title": "Mind-bending brilliance",
+      "text": "This is one of those rare films that gets better with each viewing. The layers of the plot unfold beautifully, and Hans Zimmer's score is absolutely phenomenal. A must-watch for any science fiction fan.",
+      "date": "2026-04-05",
+      "helpful": 32,
+      "comments": [
+        {
+          "id": 3,
+          "userId": "user1",
+          "username": "CinemaLover",
+          "text": "Zimmer's score for this is probably his best work ever.",
+          "date": "2026-04-06"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "movieId": 1,
+      "userId": "user5",
+      "username": "CasualViewer",
+      "avatar": "CV",
+      "rating": 4,
+      "title": "Great but confusing at times",
+      "text": "The visual spectacle is undeniable, but I found myself lost during some of the deeper dream levels. Still a fantastic movie, just requires full attention. The ensemble cast is superb.",
+      "date": "2026-04-02",
+      "helpful": 18,
+      "comments": []
+    },
+    {
+      "id": 4,
+      "movieId": 2,
+      "userId": "user2",
+      "username": "FilmBuff99",
+      "avatar": "FB",
+      "rating": 5,
+      "title": "The definitive superhero film",
+      "text": "Heath Ledger's Joker is the greatest villain performance in cinema history. Every scene he's in is electric. Nolan crafted not just a superhero movie, but a genuine crime thriller.",
+      "date": "2026-03-20",
+      "helpful": 78,
+      "comments": [
+        {
+          "id": 4,
+          "userId": "user3",
+          "username": "MovieNerd",
+          "text": "Ledger deserved every award he got for this role.",
+          "date": "2026-03-21"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "movieId": 2,
+      "userId": "user6",
+      "username": "ActionFan",
+      "avatar": "AF",
+      "rating": 5,
+      "title": "Perfect action movie",
+      "text": "The pacing is relentless and the practical effects hold up incredibly well. The truck flip scene was done for real! This movie set the standard that every superhero film since has tried to reach.",
+      "date": "2026-03-18",
+      "helpful": 56,
+      "comments": []
+    },
+    {
+      "id": 6,
+      "movieId": 3,
+      "userId": "user1",
+      "username": "CinemaLover",
+      "avatar": "CL",
+      "rating": 5,
+      "title": "Emotionally devastating and beautiful",
+      "text": "Interstellar is Nolan at his most personal. The relationship between Cooper and Murph is heartbreaking. The docking scene and the tesseract sequence are some of the most intense moments in cinema.",
+      "date": "2026-04-03",
+      "helpful": 41,
+      "comments": []
+    },
+    {
+      "id": 7,
+      "movieId": 3,
+      "userId": "user3",
+      "username": "MovieNerd",
+      "avatar": "MN",
+      "rating": 4,
+      "title": "Ambitious and mostly succeeds",
+      "text": "The science is mostly accurate (Kip Thorne consulted!), and the visuals of the black hole Gargantua are breathtaking. The third act gets a bit heavy-handed with the love transcends dimensions angle, but overall magnificent.",
+      "date": "2026-03-30",
+      "helpful": 29,
+      "comments": []
+    },
+    {
+      "id": 8,
+      "movieId": 4,
+      "userId": "user5",
+      "username": "CasualViewer",
+      "avatar": "CV",
+      "rating": 5,
+      "title": "Genre-defying masterwork",
+      "text": "Bong Joon-ho created something truly unique here. The tonal shifts from comedy to horror to thriller are seamless. The metaphor of the stairs and vertical space is genius-level filmmaking.",
+      "date": "2026-04-11",
+      "helpful": 52,
+      "comments": [
+        {
+          "id": 5,
+          "userId": "user4",
+          "username": "SciFiFan",
+          "text": "The basement reveal is one of the greatest twists in movie history.",
+          "date": "2026-04-12"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "movieId": 5,
+      "userId": "user2",
+      "username": "FilmBuff99",
+      "avatar": "FB",
+      "rating": 5,
+      "title": "The greatest film ever made",
+      "text": "There's a reason this sits at the top of every 'best movies' list. The story of hope and perseverance is told with such grace. Morgan Freeman and Tim Robbins have perfect chemistry.",
+      "date": "2026-02-25",
+      "helpful": 89,
+      "comments": []
+    },
+    {
+      "id": 10,
+      "movieId": 10,
+      "userId": "user6",
+      "username": "ActionFan",
+      "avatar": "AF",
+      "rating": 5,
+      "title": "Cinema at its finest",
+      "text": "Brando's portrayal of Don Corleone is iconic for a reason. Every frame of this film is composed like a painting. The wedding scene that opens the movie is a masterclass in establishing character and world.",
+      "date": "2026-02-01",
+      "helpful": 67,
+      "comments": []
+    },
+    {
+      "id": 11,
+      "movieId": 7,
+      "userId": "user4",
+      "username": "SciFiFan",
+      "avatar": "SF",
+      "rating": 4,
+      "title": "Epic sequel delivers",
+      "text": "Villeneuve expanded the scope magnificently while keeping the intimate character moments. The sandworm riding scene is absolutely exhilarating. Zendaya really gets to shine here.",
+      "date": "2026-04-13",
+      "helpful": 34,
+      "comments": []
+    },
+    {
+      "id": 12,
+      "movieId": 11,
+      "userId": "user3",
+      "username": "MovieNerd",
+      "avatar": "MN",
+      "rating": 5,
+      "title": "Haunting and powerful",
+      "text": "Cillian Murphy is mesmerizing. The Trinity test sequence is the most intense filmmaking I've experienced in a theater. Nolan uses IMAX to its full potential here.",
+      "date": "2026-04-06",
+      "helpful": 48,
+      "comments": []
+    }
+  ],
+  "currentUser": {
+    "id": "user1",
+    "username": "CinemaLover",
+    "avatar": "CL",
+    "email": "cinemalover@email.com",
+    "joined": "2025-09-15",
+    "bio": "Passionate movie enthusiast. I watch at least 3 movies a week and love discussing cinema with fellow film lovers.",
+    "password": "demo123"
+  }
+}
